@@ -1,0 +1,7 @@
+customer_id,customer_name,email,city,signup_date
+101,John Smith,john@example.com,Bengaluru,2026-01-15
+102,Sarah Khan,sarah@example.com,Hyderabad,2026-02-10
+103,David Miller,david@example.com,Mumbai,2026-03-05
+104,Emma Wilson,emma@example.com,Delhi,2026-04-12
+105,Michael Brown,michael@example.com,Chennai,2026-05-20
+106,Olivia Davis,olivia@example.com,Pune,2026-06-18

@@ -1,0 +1,337 @@
+2026-11-25 19:40:17,801 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 19:40:17,802 | INFO | ECOMMERCE_PROCESSOR | Successfully read 7 records from customers.csv
+2026-11-25 19:40:17,803 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-25 19:40:17,804 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-25 19:40:17,805 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 19:40:17,809 | INFO | ECOMMERCE_PROCESSOR | Successfully read 11 records from orders.csv
+2026-11-25 19:50:32,435 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 19:50:32,436 | INFO | ECOMMERCE_PROCESSOR | Successfully read 7 records from customers.csv
+2026-11-25 19:52:57,783 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 19:52:57,784 | INFO | ECOMMERCE_PROCESSOR | Successfully read 7 records from customers.csv
+2026-11-25 19:54:55,719 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 19:54:55,720 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-25 19:55:07,909 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 19:55:07,910 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-25 20:00:17,747 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 20:00:17,748 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-25 20:00:17,748 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-25 20:00:17,753 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-25 20:00:17,753 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-25 20:00:17,753 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 3 records
+2026-11-25 20:00:17,753 | WARNING | ECOMMERCE_PROCESSOR | Invalid customer record: ['Duplicate customer_id: 101']
+2026-11-25 20:00:17,754 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 2
+2026-11-25 20:00:17,754 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 1
+2026-11-25 20:03:08,413 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-25 20:03:08,414 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-25 20:06:20,006 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-25 20:06:20,045 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-25 20:06:20,045 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-25 20:06:20,045 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-25 20:06:20,045 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-25 20:06:20,045 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 3 records
+2026-11-25 20:06:20,045 | WARNING | ECOMMERCE_PROCESSOR | Invalid product record: ['Duplicate product_id: 501']
+2026-11-25 20:06:20,045 | INFO | ECOMMERCE_PROCESSOR | Valid products: 2
+2026-11-25 20:06:20,045 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 1
+2026-11-25 20:08:11,794 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 20:08:11,795 | INFO | ECOMMERCE_PROCESSOR | Successfully read 11 records from orders.csv
+2026-11-25 20:09:16,509 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 20:09:16,509 | INFO | ECOMMERCE_PROCESSOR | Successfully read 11 records from orders.csv
+2026-11-25 20:11:22,703 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 20:11:22,704 | INFO | ECOMMERCE_PROCESSOR | Successfully read 11 records from orders.csv
+2026-11-25 20:12:41,453 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 20:12:41,454 | INFO | ECOMMERCE_PROCESSOR | Successfully read 11 records from orders.csv
+2026-11-25 20:13:56,222 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 20:13:56,224 | INFO | ECOMMERCE_PROCESSOR | Successfully read 11 records from orders.csv
+2026-11-25 20:16:17,747 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 20:16:17,748 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-25 22:42:23,580 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 22:42:23,581 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-25 22:42:23,581 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-25 22:42:23,582 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-25 22:42:23,582 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 22:42:23,582 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-25 22:42:23,582 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-25 22:42:23,592 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-25 22:42:23,592 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-25 22:42:23,592 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-25 22:42:23,593 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-25 22:42:23,593 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-25 22:42:23,593 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-25 22:42:23,593 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-25 22:42:23,593 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-25 22:42:23,593 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 3 records
+2026-11-25 22:42:23,593 | WARNING | ECOMMERCE_PROCESSOR | Invalid order record: ['Customer ID does not exist: 999']
+2026-11-25 22:42:23,593 | WARNING | ECOMMERCE_PROCESSOR | Invalid order record: ['Duplicate order_id: 2001', 'Product ID does not exist: 999']
+2026-11-25 22:42:23,593 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 1
+2026-11-25 22:42:23,593 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 2
+2026-11-25 22:50:22,818 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 22:50:22,819 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-25 22:50:22,819 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-25 22:50:22,827 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-25 22:50:22,827 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-25 22:53:35,048 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 22:53:35,049 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-25 22:53:35,050 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-25 22:53:35,057 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-25 22:53:35,058 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-25 22:53:35,058 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-25 22:53:35,058 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-25 22:53:35,059 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-25 22:53:35,059 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-25 22:53:35,059 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-25 22:55:19,543 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 22:55:19,544 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-25 22:55:19,544 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-25 22:55:19,551 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-25 22:55:19,551 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-25 22:55:19,551 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-25 22:55:19,552 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-25 22:55:19,552 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-25 22:55:19,552 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-25 22:55:19,552 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-25 22:55:19,553 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 22:55:19,553 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-25 22:55:19,553 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-25 22:55:19,553 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-25 22:55:19,554 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 22:55:19,554 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-25 22:55:19,554 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-25 22:55:19,555 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-25 22:55:19,555 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-25 22:55:19,555 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-25 22:55:19,555 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-25 22:55:19,555 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-25 22:55:19,555 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-25 22:55:19,555 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-25 22:55:19,555 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-25 22:59:26,922 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-25 22:59:26,922 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-25 22:59:26,923 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-25 22:59:26,923 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-25 22:59:26,923 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-25 22:59:26,924 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-25 22:59:26,924 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-25 22:59:26,932 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-25 22:59:26,932 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-25 22:59:26,932 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-25 22:59:26,932 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-25 22:59:26,932 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-25 22:59:26,933 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-25 22:59:26,933 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-25 22:59:26,933 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-26 12:15:20,041 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-26 12:15:20,043 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-26 12:15:20,043 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-26 12:15:20,044 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-26 12:15:20,044 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-26 12:15:20,051 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-26 12:15:20,052 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-26 12:15:20,068 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-26 12:15:20,068 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-26 12:15:20,069 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-26 12:15:20,069 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-26 12:15:20,070 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-26 12:15:20,070 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-26 12:15:20,070 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-26 12:15:20,071 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-26 12:17:48,623 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-26 12:17:48,624 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-26 12:17:48,625 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-26 12:17:48,625 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-26 12:17:48,625 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-26 12:17:48,626 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-26 12:17:48,626 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-26 12:17:48,632 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-26 12:17:48,632 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-26 12:17:48,633 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-26 12:17:48,633 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-26 12:17:48,633 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-26 12:17:48,633 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-26 12:17:48,633 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-26 12:17:48,633 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-26 12:19:41,857 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-26 12:19:41,858 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-26 12:19:41,858 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-26 12:19:41,858 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-26 12:19:41,859 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-26 12:19:41,862 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-26 12:19:41,862 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-26 12:19:41,869 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-26 12:19:41,870 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-26 12:19:41,870 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-26 12:19:41,870 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-26 12:19:41,870 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-26 12:19:41,870 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-26 12:19:41,871 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-26 12:19:41,871 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-26 12:25:55,424 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-26 12:25:55,426 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-26 12:25:55,426 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-26 12:25:55,426 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-26 12:25:55,426 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-26 12:25:55,428 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-26 12:25:55,428 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-26 12:25:55,437 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-26 12:25:55,438 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-26 12:25:55,438 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-26 12:25:55,439 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-26 12:25:55,439 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-26 12:25:55,439 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-26 12:25:55,440 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-26 12:25:55,441 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-26 12:46:40,648 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-26 12:46:40,650 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-26 12:46:40,650 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-26 12:46:40,651 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-26 12:46:40,651 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-26 12:46:40,652 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-26 12:46:40,652 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-26 12:46:40,661 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-26 12:46:40,662 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-26 12:46:40,662 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-26 12:46:40,662 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-26 12:46:40,662 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-26 12:46:40,662 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-26 12:46:40,662 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-26 12:46:40,663 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-26 12:46:40,663 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders CSV report
+2026-11-26 12:46:40,664 | INFO | ECOMMERCE_PROCESSOR | Successfully generated CSV report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.csv
+2026-11-26 12:55:24,360 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-26 12:55:24,361 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-26 12:55:24,361 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-26 12:55:24,362 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-26 12:55:24,362 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-26 12:55:24,363 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-26 12:55:24,363 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-26 12:55:24,376 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-26 12:55:24,376 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-26 12:55:24,376 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-26 12:55:24,376 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-26 12:55:24,377 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-26 12:55:24,377 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-26 12:55:24,377 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-26 12:55:24,377 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-26 12:55:24,377 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders CSV report
+2026-11-26 12:55:24,378 | INFO | ECOMMERCE_PROCESSOR | Successfully generated CSV report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.csv
+2026-11-26 12:55:24,378 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders JSON report
+2026-11-26 12:55:24,379 | INFO | ECOMMERCE_PROCESSOR | Successfully generated JSON report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.json
+2026-11-27 11:18:29,467 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-27 11:18:29,469 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-27 11:18:29,469 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-27 11:18:29,470 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-27 11:18:29,471 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-27 11:18:29,473 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-27 11:18:29,474 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-27 11:18:29,503 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-27 11:18:29,511 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-27 11:18:29,511 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-27 11:18:29,545 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-27 11:18:29,546 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-27 11:18:29,546 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-27 11:18:29,547 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-27 11:18:29,547 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-27 11:18:29,548 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders CSV report
+2026-11-27 11:18:29,552 | INFO | ECOMMERCE_PROCESSOR | Successfully generated CSV report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.csv
+2026-11-27 11:18:29,552 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders JSON report
+2026-11-27 11:18:29,561 | INFO | ECOMMERCE_PROCESSOR | Successfully generated JSON report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.json
+2026-11-27 11:18:29,563 | INFO | ECOMMERCE_PROCESSOR | Generating business summary JSON report
+2026-11-27 11:18:29,564 | INFO | ECOMMERCE_PROCESSOR | Successfully generated business summary: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/business_summary.json
+2026-11-27 11:34:00,353 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-27 11:34:00,354 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-27 11:34:00,354 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-27 11:34:00,355 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-27 11:34:00,355 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-27 11:34:00,356 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-27 11:34:00,356 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-27 11:34:00,361 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-27 11:34:00,361 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-27 11:34:00,361 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-27 11:34:00,361 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-27 11:34:00,362 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-27 11:34:00,362 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-27 11:34:00,362 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-27 11:34:00,362 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-27 11:34:00,362 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders CSV report
+2026-11-27 11:34:00,364 | INFO | ECOMMERCE_PROCESSOR | Successfully generated CSV report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.csv
+2026-11-27 11:34:00,364 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders JSON report
+2026-11-27 11:34:00,365 | INFO | ECOMMERCE_PROCESSOR | Successfully generated JSON report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.json
+2026-11-27 11:34:00,365 | INFO | ECOMMERCE_PROCESSOR | Generating business summary JSON report
+2026-11-27 11:34:00,366 | INFO | ECOMMERCE_PROCESSOR | Successfully generated business summary: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/business_summary.json
+2026-11-27 11:34:00,369 | INFO | ECOMMERCE_PROCESSOR | Generating rejected records JSON report
+2026-11-27 11:34:00,371 | INFO | ECOMMERCE_PROCESSOR | Successfully generated rejected records report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/rejected_records.json
+2026-11-27 11:52:03,241 | INFO | ECOMMERCE_PROCESSOR | ========== E-COMMERCE PIPELINE STARTED ==========
+2026-11-27 11:52:03,242 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-27 11:52:03,243 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-27 11:52:03,243 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-27 11:52:03,243 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-27 11:52:03,244 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-27 11:52:03,244 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-27 11:52:03,244 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-27 11:52:03,252 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-27 11:52:03,252 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-27 11:52:03,252 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-27 11:52:03,253 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-27 11:52:03,253 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-27 11:52:03,253 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-27 11:52:03,254 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-27 11:52:03,255 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-27 11:52:03,255 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders CSV report
+2026-11-27 11:52:03,256 | INFO | ECOMMERCE_PROCESSOR | Successfully generated CSV report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.csv
+2026-11-27 11:52:03,257 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders JSON report
+2026-11-27 11:52:03,257 | INFO | ECOMMERCE_PROCESSOR | Successfully generated JSON report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.json
+2026-11-27 11:52:03,258 | INFO | ECOMMERCE_PROCESSOR | Generating business summary JSON report
+2026-11-27 11:52:03,260 | INFO | ECOMMERCE_PROCESSOR | Successfully generated business summary: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/business_summary.json
+2026-11-27 11:52:03,260 | INFO | ECOMMERCE_PROCESSOR | Generating rejected records JSON report
+2026-11-27 11:52:03,261 | INFO | ECOMMERCE_PROCESSOR | Successfully generated rejected records report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/rejected_records.json
+2026-11-27 11:52:03,261 | INFO | ECOMMERCE_PROCESSOR | ========== PIPELINE SUMMARY ==========
+2026-11-27 11:52:03,261 | INFO | ECOMMERCE_PROCESSOR | ========== E-COMMERCE PIPELINE COMPLETED ==========
+2026-11-27 11:57:20,256 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-27 11:57:20,259 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-27 11:57:20,259 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-27 11:57:20,260 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-27 11:57:20,260 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-27 11:57:20,261 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-27 11:57:20,261 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-27 11:57:20,280 | WARNING | ECOMMERCE_PROCESSOR | Invalid customer record: ['Invalid email format']
+2026-11-27 11:57:20,280 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 5
+2026-11-27 11:57:20,280 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 1
+2026-11-27 11:57:20,281 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-27 11:57:20,281 | WARNING | ECOMMERCE_PROCESSOR | Invalid product record: ['unit_price cannot be negative']
+2026-11-27 11:57:20,281 | INFO | ECOMMERCE_PROCESSOR | Valid products: 4
+2026-11-27 11:57:20,281 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 1
+2026-11-27 11:57:20,281 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-27 11:57:20,281 | WARNING | ECOMMERCE_PROCESSOR | Invalid order record: ['Customer ID does not exist: 999', 'Product ID does not exist: 501']
+2026-11-27 11:57:20,281 | WARNING | ECOMMERCE_PROCESSOR | Invalid order record: ['Customer ID does not exist: 101']
+2026-11-27 11:57:20,281 | WARNING | ECOMMERCE_PROCESSOR | Invalid order record: ['Product ID does not exist: 501']
+2026-11-27 11:57:20,281 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 7
+2026-11-27 11:57:20,281 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 3
+2026-11-27 11:57:20,282 | INFO | ECOMMERCE_PROCESSOR | Generating rejected records JSON report
+2026-11-27 11:57:20,282 | INFO | ECOMMERCE_PROCESSOR | Successfully generated rejected records report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/rejected_records.json
+2026-11-27 11:59:25,721 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/missing_test.csv
+2026-11-27 11:59:25,721 | ERROR | ECOMMERCE_PROCESSOR | CSV file not found: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/missing_test.csv
+2026-11-27 12:00:13,464 | INFO | ECOMMERCE_PROCESSOR | ========== E-COMMERCE PIPELINE STARTED ==========
+2026-11-27 12:00:13,465 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/customers.csv
+2026-11-27 12:00:13,465 | INFO | ECOMMERCE_PROCESSOR | Successfully read 6 records from customers.csv
+2026-11-27 12:00:13,466 | INFO | ECOMMERCE_PROCESSOR | Reading JSON file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/products.json
+2026-11-27 12:00:13,466 | INFO | ECOMMERCE_PROCESSOR | Successfully read JSON file: products.json
+2026-11-27 12:00:13,467 | INFO | ECOMMERCE_PROCESSOR | Reading CSV file: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/data/orders.csv
+2026-11-27 12:00:13,467 | INFO | ECOMMERCE_PROCESSOR | Successfully read 10 records from orders.csv
+2026-11-27 12:00:13,469 | INFO | ECOMMERCE_PROCESSOR | Starting customer dataset validation: 6 records
+2026-11-27 12:00:13,477 | INFO | ECOMMERCE_PROCESSOR | Valid customers: 6
+2026-11-27 12:00:13,478 | INFO | ECOMMERCE_PROCESSOR | Invalid customers: 0
+2026-11-27 12:00:13,478 | INFO | ECOMMERCE_PROCESSOR | Starting product dataset validation: 5 records
+2026-11-27 12:00:13,478 | INFO | ECOMMERCE_PROCESSOR | Valid products: 5
+2026-11-27 12:00:13,478 | INFO | ECOMMERCE_PROCESSOR | Invalid products: 0
+2026-11-27 12:00:13,478 | INFO | ECOMMERCE_PROCESSOR | Starting order dataset validation: 10 records
+2026-11-27 12:00:13,479 | INFO | ECOMMERCE_PROCESSOR | Valid orders: 10
+2026-11-27 12:00:13,479 | INFO | ECOMMERCE_PROCESSOR | Invalid orders: 0
+2026-11-27 12:00:13,479 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders CSV report
+2026-11-27 12:00:13,480 | INFO | ECOMMERCE_PROCESSOR | Successfully generated CSV report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.csv
+2026-11-27 12:00:13,480 | INFO | ECOMMERCE_PROCESSOR | Generating processed orders JSON report
+2026-11-27 12:00:13,481 | INFO | ECOMMERCE_PROCESSOR | Successfully generated JSON report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/processed_orders.json
+2026-11-27 12:00:13,481 | INFO | ECOMMERCE_PROCESSOR | Generating business summary JSON report
+2026-11-27 12:00:13,482 | INFO | ECOMMERCE_PROCESSOR | Successfully generated business summary: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/business_summary.json
+2026-11-27 12:00:13,482 | INFO | ECOMMERCE_PROCESSOR | Generating rejected records JSON report
+2026-11-27 12:00:13,483 | INFO | ECOMMERCE_PROCESSOR | Successfully generated rejected records report: /Users/jamalahamad/Documents/AzureDataEngineering/ecommerce_data_processing/output/rejected_records.json
+2026-11-27 12:00:13,483 | INFO | ECOMMERCE_PROCESSOR | ========== PIPELINE SUMMARY ==========
+2026-11-27 12:00:13,483 | INFO | ECOMMERCE_PROCESSOR | ========== E-COMMERCE PIPELINE COMPLETED ==========

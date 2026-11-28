@@ -1,0 +1,11 @@
+order_id,customer_id,customer_name,city,product_id,product_name,category,quantity,unit_price,order_total,order_date,order_status
+1001,101,John Smith,Bengaluru,501,Laptop,Electronics,1,50000,50000,2026-11-20,Completed
+1002,102,Sarah Khan,Hyderabad,502,Wireless Mouse,Accessories,2,1000,2000,2026-11-20,Completed
+1003,103,David Miller,Mumbai,503,Keyboard,Accessories,1,3000,3000,2026-11-21,Completed
+1004,101,John Smith,Bengaluru,504,Monitor,Electronics,1,15000,15000,2026-11-21,Completed
+1005,104,Emma Wilson,Delhi,505,Headphones,Audio,2,2500,5000,2026-11-22,Completed
+1006,105,Michael Brown,Chennai,501,Laptop,Electronics,1,50000,50000,2026-11-22,Cancelled
+1007,106,Olivia Davis,Pune,502,Wireless Mouse,Accessories,3,1000,3000,2026-11-23,Completed
+1008,102,Sarah Khan,Hyderabad,505,Headphones,Audio,1,2500,2500,2026-11-23,Pending
+1009,103,David Miller,Mumbai,504,Monitor,Electronics,2,15000,30000,2026-11-24,Completed
+1010,104,Emma Wilson,Delhi,503,Keyboard,Accessories,1,3000,3000,2026-11-24,Completed
